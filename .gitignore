@@ -1,0 +1,12 @@
+.venv/
+.venv311/
+__pycache__/
+*.pyc
+.idea/
+.DS_Store
+checkpoints/
+results/
+data/raw/
+data/processed/
+data/splits/
+*.pt
